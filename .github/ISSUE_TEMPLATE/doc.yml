@@ -1,0 +1,29 @@
+name: Documentation
+description: Request a documentation change.
+title: "[Doc]: "
+labels:
+  - documentation
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the documentation change needed.
+      placeholder: What should be added or updated?
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: Link or path to the relevant documentation.
+      placeholder: README.md
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Add context, examples, or acceptance criteria.
+    validations:
+      required: false
